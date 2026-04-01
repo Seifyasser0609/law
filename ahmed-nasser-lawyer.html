@@ -1,0 +1,1085 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>أحمد ناصر | محامٍ موثوق في التجمع الخامس</title>
+  <meta name="description" content="أحمد ناصر — دعم قانوني موثوق في التجمع الخامس. اهتمام شخصي، أخلاق مهنية، خبرة مثبتة. اتصل أو واتساب اليوم.">
+  <meta name="keywords" content="محامي التجمع الخامس, محامي موثوق مصر, استشارات قانونية التجمع, أحمد ناصر">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    /* نفس التصميم تماماً – لم يتغير شيء */
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --black: #0a0a0a;
+      --black-2: #111111;
+      --black-3: #1a1a1a;
+      --black-card: #161616;
+      --gold: #c9a23e;
+      --gold-light: #e2ba5a;
+      --gold-dim: rgba(201,162,62,0.15);
+      --gold-border: rgba(201,162,62,0.3);
+      --white: #ffffff;
+      --off-white: #f5f0e8;
+      --text-muted: #888880;
+      --text-light: #cccccc;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: var(--black);
+      color: var(--white);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* Noise texture overlay */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.4;
+    }
+
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 2rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* ── HEADER ── */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 999;
+      background: rgba(10,10,10,0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--gold-border);
+    }
+
+    .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.1rem 2rem;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .logo {
+      display: flex;
+      flex-direction: column;
+    }
+    .logo h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--white);
+      letter-spacing: 0.5px;
+      line-height: 1;
+    }
+    .logo h1 span { color: var(--gold); }
+    .logo p {
+      font-size: 0.72rem;
+      color: var(--gold);
+      font-weight: 500;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-top: 3px;
+    }
+
+    .nav-links { display: flex; gap: 2.2rem; list-style: none; }
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 500;
+      color: var(--text-light);
+      transition: color 0.2s;
+      font-size: 0.95rem;
+      letter-spacing: 0.3px;
+      position: relative;
+      padding-bottom: 3px;
+    }
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0;
+      width: 0; height: 1px;
+      background: var(--gold);
+      transition: width 0.25s;
+    }
+    .nav-links a:hover, .nav-links a.active {
+      color: var(--gold);
+    }
+    .nav-links a:hover::after, .nav-links a.active::after { width: 100%; }
+
+    /* ── BUTTONS ── */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.85rem 1.8rem;
+      border-radius: 4px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: all 0.25s ease;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      letter-spacing: 0.3px;
+    }
+    .btn-gold {
+      background: var(--gold);
+      color: var(--black);
+    }
+    .btn-gold:hover {
+      background: var(--gold-light);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(201,162,62,0.3);
+    }
+    .btn-outline {
+      background: transparent;
+      border: 1px solid var(--gold-border);
+      color: var(--gold);
+    }
+    .btn-outline:hover {
+      border-color: var(--gold);
+      background: var(--gold-dim);
+    }
+    .btn-whatsapp {
+      background: #25D366;
+      color: white;
+    }
+    .btn-whatsapp:hover {
+      background: #1da851;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(37,211,102,0.25);
+    }
+    .btn-dark {
+      background: var(--black-3);
+      color: var(--white);
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+    .btn-dark:hover {
+      border-color: var(--gold-border);
+      background: var(--black-card);
+    }
+
+    /* ── PAGES ── */
+    .page { display: none; animation: fadeUp 0.45s ease; }
+    .active-page { display: block; }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ── HERO ── */
+    .hero {
+      min-height: 88vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      background: radial-gradient(ellipse 70% 60% at 60% 50%, rgba(201,162,62,0.06) 0%, transparent 70%);
+    }
+
+    .hero-bg-lines {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(201,162,62,0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(201,162,62,0.04) 1px, transparent 1px);
+      background-size: 80px 80px;
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+      width: 100%;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--gold-dim);
+      border: 1px solid var(--gold-border);
+      color: var(--gold);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 0.4rem 1rem;
+      border-radius: 3px;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3.8rem;
+      font-weight: 700;
+      line-height: 1.1;
+      color: var(--white);
+      margin-bottom: 1.2rem;
+    }
+    .hero h1 em {
+      color: var(--gold);
+      font-style: italic;
+    }
+
+    .hero-sub {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      margin-bottom: 2.2rem;
+      max-width: 480px;
+      line-height: 1.7;
+    }
+
+    .hero-ctas {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-bottom: 3rem;
+    }
+
+    .hero-trust {
+      display: flex;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+    .hero-trust-item {
+      display: flex;
+      flex-direction: column;
+    }
+    .hero-trust-item strong {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.6rem;
+      color: var(--gold);
+      line-height: 1;
+    }
+    .hero-trust-item span {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-top: 3px;
+    }
+
+    .hero-photo-wrap {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+    }
+
+    .hero-photo-frame {
+      position: relative;
+      width: 100%;
+      max-width: 440px;
+    }
+
+    .hero-photo-frame::before {
+      content: '';
+      position: absolute;
+      top: -16px; right: -16px;
+      width: 100%; height: 100%;
+      border: 2px solid var(--gold-border);
+      border-radius: 4px;
+      pointer-events: none;
+      z-index: 0;
+    }
+    .hero-photo-frame::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(10,10,10,0.6) 0%, transparent 50%);
+      border-radius: 4px;
+      z-index: 1;
+    }
+
+    .hero-photo-frame img {
+      width: 100%;
+      height: 520px;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: 4px;
+      display: block;
+      position: relative;
+      z-index: 0;
+      filter: grayscale(20%) contrast(1.05);
+    }
+
+    .hero-photo-tag {
+      position: absolute;
+      bottom: 24px;
+      left: 24px;
+      z-index: 2;
+      background: rgba(10,10,10,0.85);
+      border: 1px solid var(--gold-border);
+      backdrop-filter: blur(8px);
+      padding: 0.8rem 1.2rem;
+      border-radius: 4px;
+    }
+    .hero-photo-tag strong {
+      display: block;
+      font-family: 'Playfair Display', serif;
+      font-size: 1rem;
+      color: var(--white);
+    }
+    .hero-photo-tag span {
+      font-size: 0.75rem;
+      color: var(--gold);
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .gold-bar {
+      display: inline-block;
+      width: 40px;
+      height: 3px;
+      background: var(--gold);
+      margin-bottom: 1.2rem;
+    }
+
+    /* ── GOLD DIVIDER ── */
+    .divider {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin: 1.5rem 0;
+    }
+    .divider::before, .divider::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--gold-border);
+    }
+    .divider i { color: var(--gold); font-size: 0.8rem; }
+
+    /* ── SECTION TITLE ── */
+    .section-head { margin-bottom: 3rem; }
+    .section-label {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--gold);
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 0.6rem;
+    }
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.4rem;
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1.2;
+    }
+    .section-title span { color: var(--gold); }
+
+    /* ── STATS ── */
+    .stats-strip {
+      background: var(--black-card);
+      border-top: 1px solid var(--gold-border);
+      border-bottom: 1px solid var(--gold-border);
+      padding: 2.5rem 0;
+      margin: 0;
+    }
+    .stats-inner {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0;
+    }
+    .stat-item {
+      text-align: center;
+      padding: 0 2rem;
+      border-right: 1px solid var(--gold-border);
+    }
+    .stat-item:last-child { border-right: none; }
+    .stat-item h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.8rem;
+      font-weight: 700;
+      color: var(--gold);
+      line-height: 1;
+    }
+    .stat-item p {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      margin-top: 0.4rem;
+    }
+
+    /* ── CARDS ── */
+    .card {
+      background: var(--black-card);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 4px;
+      padding: 2rem;
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    .card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 3px; height: 0;
+      background: var(--gold);
+      transition: height 0.3s ease;
+    }
+    .card:hover { border-color: var(--gold-border); transform: translateY(-4px); }
+    .card:hover::before { height: 100%; }
+    .card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.1rem;
+      color: var(--white);
+      margin-bottom: 0.6rem;
+    }
+    .card p { color: var(--text-muted); font-size: 0.92rem; line-height: 1.7; }
+    .card-icon {
+      width: 48px; height: 48px;
+      background: var(--gold-dim);
+      border: 1px solid var(--gold-border);
+      border-radius: 4px;
+      display: flex; align-items: center; justify-content: center;
+      color: var(--gold);
+      font-size: 1.1rem;
+      margin-bottom: 1.2rem;
+    }
+
+    /* ── GRIDS ── */
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2.5rem; align-items: center; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+
+    /* ── TESTIMONIAL ── */
+    .testimonial-card {
+      background: var(--black-card);
+      border: 1px solid var(--gold-border);
+      border-radius: 4px;
+      padding: 2rem;
+      position: relative;
+    }
+    .testimonial-card::before {
+      content: '"';
+      font-family: 'Playfair Display', serif;
+      font-size: 5rem;
+      color: var(--gold);
+      opacity: 0.2;
+      position: absolute;
+      top: -10px; left: 16px;
+      line-height: 1;
+    }
+    .testimonial-card p {
+      color: var(--text-light);
+      font-size: 0.95rem;
+      line-height: 1.8;
+      margin-bottom: 1.2rem;
+      position: relative;
+      z-index: 1;
+    }
+    .testimonial-card h4 {
+      font-size: 0.85rem;
+      color: var(--gold);
+      letter-spacing: 1px;
+    }
+
+    /* ── ABOUT SECTION ── */
+    .about-photo-wrap {
+      position: relative;
+    }
+    .about-photo-wrap img {
+      width: 100%;
+      border-radius: 4px;
+      object-fit: cover;
+      object-position: center top;
+      height: 500px;
+      filter: grayscale(15%) contrast(1.05);
+    }
+    .about-photo-badge {
+      position: absolute;
+      bottom: 28px; right: -20px;
+      background: var(--gold);
+      color: var(--black);
+      padding: 1rem 1.5rem;
+      border-radius: 4px;
+      text-align: center;
+      box-shadow: 0 12px 30px rgba(201,162,62,0.3);
+    }
+    .about-photo-badge strong {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      display: block;
+      line-height: 1;
+    }
+    .about-photo-badge span {
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    /* ── SERVICES ── */
+    .service-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 1.2rem;
+      background: var(--black-card);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 4px;
+      padding: 1.6rem;
+      transition: all 0.25s;
+    }
+    .service-card:hover { border-color: var(--gold-border); }
+    .service-card .svc-icon {
+      width: 44px; height: 44px;
+      flex-shrink: 0;
+      background: var(--gold-dim);
+      border: 1px solid var(--gold-border);
+      border-radius: 4px;
+      display: flex; align-items: center; justify-content: center;
+      color: var(--gold);
+      font-size: 1rem;
+    }
+    .service-card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1rem;
+      color: var(--white);
+      margin-bottom: 0.3rem;
+    }
+    .service-card p { color: var(--text-muted); font-size: 0.88rem; }
+
+    /* ── CTA STRIP ── */
+    .cta-strip {
+      background: linear-gradient(135deg, var(--gold) 0%, #a07820 100%);
+      padding: 4rem 0;
+      position: relative;
+      overflow: hidden;
+    }
+    .cta-strip::before {
+      content: '';
+      position: absolute;
+      top: -60px; right: -60px;
+      width: 300px; height: 300px;
+      border: 60px solid rgba(255,255,255,0.08);
+      border-radius: 50%;
+    }
+    .cta-strip-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+    .cta-strip h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      color: var(--black);
+    }
+    .cta-strip p { color: rgba(0,0,0,0.65); margin-top: 0.4rem; }
+    .cta-strip-btns { display: flex; gap: 1rem; }
+
+    /* ── CONTACT ── */
+    .contact-row {
+      display: flex;
+      align-items: center;
+      gap: 1.2rem;
+      padding: 1.4rem;
+      background: var(--black-card);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 4px;
+      margin-bottom: 1rem;
+      transition: border-color 0.2s;
+    }
+    .contact-row:hover { border-color: var(--gold-border); }
+    .contact-row-icon {
+      width: 48px; height: 48px;
+      background: var(--gold-dim);
+      border: 1px solid var(--gold-border);
+      border-radius: 4px;
+      display: flex; align-items: center; justify-content: center;
+      color: var(--gold);
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+    .contact-row strong { display: block; color: var(--white); font-size: 0.88rem; margin-bottom: 2px; }
+    .contact-row a { color: var(--text-muted); text-decoration: none; font-size: 0.95rem; }
+    .contact-row a:hover { color: var(--gold); }
+    .contact-row span { color: var(--text-muted); font-size: 0.95rem; }
+
+    /* ── MAP PLACEHOLDER ── */
+    .map-placeholder {
+      background: var(--black-card);
+      border: 1px solid var(--gold-border);
+      border-radius: 4px;
+      height: 220px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-top: 1.5rem;
+    }
+    .map-placeholder i { font-size: 2rem; color: var(--gold); }
+
+    /* ── PILLARS ── */
+    .pillar-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      padding: 1.2rem 0;
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+    }
+    .pillar-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--gold);
+      opacity: 0.35;
+      line-height: 1;
+      min-width: 32px;
+    }
+    .pillar-item h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1rem;
+      color: var(--white);
+      margin-bottom: 0.3rem;
+    }
+    .pillar-item p { color: var(--text-muted); font-size: 0.88rem; }
+
+    /* ── STICKY FLOAT ── */
+    .sticky-buttons {
+      position: fixed;
+      bottom: 2rem; right: 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+      z-index: 500;
+    }
+    .float-btn {
+      display: flex; align-items: center; gap: 0.7rem;
+      padding: 0.75rem 1.3rem;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 0.88rem;
+      text-decoration: none;
+      transition: all 0.2s;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+    }
+    .float-call { background: var(--gold); color: var(--black); }
+    .float-call:hover { background: var(--gold-light); transform: scale(1.04); }
+    .float-wa { background: #25D366; color: white; }
+    .float-wa:hover { background: #1da851; transform: scale(1.04); }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--black-card);
+      border-top: 1px solid var(--gold-border);
+      padding: 2.5rem 0;
+      text-align: center;
+    }
+    footer .foot-logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.4rem;
+      color: var(--gold);
+      margin-bottom: 0.5rem;
+    }
+    footer p {
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      line-height: 1.8;
+    }
+
+    /* ── EXPERIENCE TIMELINE ── */
+    .timeline-item {
+      position: relative;
+      padding-left: 2rem;
+      margin-bottom: 1.5rem;
+    }
+    .timeline-item::before {
+      content: '';
+      position: absolute;
+      left: 0; top: 6px;
+      width: 8px; height: 8px;
+      background: var(--gold);
+      border-radius: 50%;
+    }
+    .timeline-item::after {
+      content: '';
+      position: absolute;
+      left: 3.5px; top: 18px;
+      width: 1px;
+      height: calc(100% + 8px);
+      background: var(--gold-border);
+    }
+    .timeline-item:last-child::after { display: none; }
+    .timeline-item h4 { color: var(--white); font-size: 0.95rem; margin-bottom: 0.2rem; }
+    .timeline-item p { color: var(--text-muted); font-size: 0.85rem; }
+
+    /* ── SECTIONS ── */
+    .section { padding: 5rem 0; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      .grid-2, .grid-3, .stats-inner { grid-template-columns: 1fr; }
+      .stats-inner { gap: 2rem; }
+      .stat-item { border-right: none; border-bottom: 1px solid var(--gold-border); padding-bottom: 1.5rem; }
+      .stat-item:last-child { border-bottom: none; }
+      .nav-container { flex-direction: column; gap: 0.8rem; }
+      .nav-links { gap: 1rem; flex-wrap: wrap; justify-content: center; }
+      .hero-inner { grid-template-columns: 1fr; }
+      .hero { padding: 3rem 0; min-height: auto; }
+      .hero h1 { font-size: 2.6rem; }
+      .hero-photo-wrap { display: none; }
+      .about-photo-badge { right: 10px; }
+      .cta-strip-inner { flex-direction: column; text-align: center; }
+      .cta-strip-btns { justify-content: center; }
+      .sticky-buttons { bottom: 1rem; right: 1rem; }
+      .section-title { font-size: 1.9rem; }
+      .container { padding: 0 1.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="nav-container">
+    <div class="logo">
+      <h1>أحمد <span>ناصر</span></h1>
+      <p>محامٍ بخبرة &bull; مستشار قانوني موثوق</p>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#" data-page="home" class="nav-link active">الرئيسية</a></li>
+      <li><a href="#" data-page="about" class="nav-link">نبذة</a></li>
+      <li><a href="#" data-page="services" class="nav-link">الخدمات</a></li>
+      <li><a href="#" data-page="contact" class="nav-link">اتصل بي</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+
+<!-- ══════════════════════════ الصفحة الرئيسية ══════════════════════════ -->
+<div id="home-page" class="page active-page">
+
+  <!-- القسم الرئيسي -->
+  <section class="hero">
+    <div class="hero-bg-lines"></div>
+    <div class="container">
+      <div class="hero-inner">
+        <div>
+          <div class="hero-badge"><i class="fas fa-balance-scale"></i> عضو بنقابة المحامين منذ 2011</div>
+          <h1>وضوح قانوني<br>في <em>كل قضية</em></h1>
+          <p class="hero-sub">محامٍ ذو خبرة في التجمع الخامس، يقدم حلولاً قانونية موثوقة بنزاهة مطلقة واهتمام شخصي وسجل حافل.</p>
+          <div class="hero-ctas">
+            <a href="tel:+201234567890" class="btn btn-gold"><i class="fas fa-phone-alt"></i> اتصل الآن</a>
+            <a href="https://wa.me/201234567890?text=مرحباً%20أحمد،%20أحتاج%20لدعم%20قانوني" class="btn btn-whatsapp" target="_blank"><i class="fab fa-whatsapp"></i> واتساب</a>
+          </div>
+          <div class="hero-trust">
+            <div class="hero-trust-item"><strong>12+</strong><span>سنوات خبرة</span></div>
+            <div class="hero-trust-item"><strong>500+</strong><span>عميل خدمتهم</span></div>
+            <div class="hero-trust-item"><strong>350+</strong><span>قضية تم حلها</span></div>
+          </div>
+        </div>
+        <div class="hero-photo-wrap">
+          <div class="hero-photo-frame">
+            <img src="ahmed.png" alt="أحمد ناصر، محامٍ في التجمع الخامس">
+            <div class="hero-photo-tag">
+              <strong>أحمد ناصر</strong>
+              <span>محامٍ &bull; التجمع الخامس</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- إحصائيات -->
+  <div class="stats-strip">
+    <div class="container">
+      <div class="stats-inner">
+        <div class="stat-item"><h3>12+</h3><p>سنوات خبرة</p></div>
+        <div class="stat-item"><h3>500+</h3><p>عميل خدمتهم</p></div>
+        <div class="stat-item"><h3>800+</h3><p>عقد تمت مراجعته</p></div>
+        <div class="stat-item"><h3>350+</h3><p>قضية تم حلها</p></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- لمحة عن المحامي -->
+  <section class="section">
+    <div class="container">
+      <div class="grid-2">
+        <div>
+          <div class="section-head">
+            <p class="section-label">شريكك الموثوق</p>
+            <h2 class="section-title">خبرة. <span>أخلاق.</span> تفانٍ.</h2>
+          </div>
+          <p style="color:var(--text-muted); line-height:1.8; margin-bottom:1rem;">أنا أحمد ناصر، محامٍ موثوق في التجمع الخامس. أمتلك أكثر من 12 عاماً من الخبرة، وأقدم إرشادًا قانونيًا واضحًا وأخلاقيًا وشخصيًا. أؤمن أن القانون يتعلق بالناس والثقة وراحة البال.</p>
+          <p style="color:var(--text-muted); line-height:1.8; margin-bottom:2rem;">سواء كانت نزاعًا مدنيًا معقدًا، أو قضية أسرة، أو اتفاقية تجارية، فإنني أقدم استشارة صادقة وتمثيلاً قويًا.</p>
+
+          <div class="pillar-item"><span class="pillar-num">01</span><div><h3>خبرة عميقة</h3><p>أكثر من 12 عامًا في التعامل مع القضايا المدنية والتجارية وقضايا الأسرة والعقارات.</p></div></div>
+          <div class="pillar-item"><span class="pillar-num">02</span><div><h3>أخلاق وشفافية</h3><p>تقييم صادق، بدون أجندات خفية. ثقتك هي أساس عملي.</p></div></div>
+          <div class="pillar-item"><span class="pillar-num">03</span><div><h3>اهتمام شخصي</h3><p>كل عميل يحظى بدعم مخصص. أنا متاح وملتزم بقضيتك.</p></div></div>
+
+          <div style="margin-top:2rem;">
+            <a href="#" data-page="about" class="btn btn-outline nav-link">اقرأ قصتي <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div style="position:relative;">
+          <img src="ahmed.png" alt="أحمد ناصر" style="width:100%; border-radius:4px; object-fit:cover; object-position:center top; height:480px; filter:grayscale(15%) contrast(1.05);">
+          <div style="position:absolute; bottom:-16px; right:-16px; background:var(--gold); color:var(--black); padding:1.2rem 1.6rem; border-radius:4px; text-align:center; box-shadow: 0 12px 30px rgba(201,162,62,0.3);">
+            <strong style="font-family:'Playfair Display',serif; font-size:2rem; display:block; line-height:1;">12+</strong>
+            <span style="font-size:0.75rem; font-weight:600; text-transform:uppercase; letter-spacing:1px;">سنوات ممارسة</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- نظرة على الخدمات -->
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="section-head" style="text-align:center;">
+        <p class="section-label">ما أقدمه</p>
+        <h2 class="section-title">مجالات <span>الخدمة</span></h2>
+      </div>
+      <div class="grid-3">
+        <div class="card"><div class="card-icon"><i class="fas fa-file-signature"></i></div><h3>صياغة العقود</h3><p>اتفاقيات محكمة للشؤون التجارية والشخصية. دقيقة وقابلة للتنفيذ وواضحة.</p></div>
+        <div class="card"><div class="card-icon"><i class="fas fa-balance-scale"></i></div><h3>القانون المدني والتجاري</h3><p>تسوية المنازعات والدعاوى القضائية بدقة استراتيجية.</p></div>
+        <div class="card"><div class="card-icon"><i class="fas fa-home"></i></div><h3>العقارات والممتلكات</h3><p>قضايا الملكية، مراجعة العقود، وصفقات التطوير في إطار القانون المصري.</p></div>
+        <div class="card"><div class="card-icon"><i class="fas fa-users"></i></div><h3>قانون الأسرة</h3><p>الطلاق، الحضانة، والنفقة بتقدير وتعاطف.</p></div>
+        <div class="card"><div class="card-icon"><i class="fas fa-landmark"></i></div><h3>التقاضي المدني</h3><p>تمثيل قوي في المحاكم باستراتيجية واضحة منذ اليوم الأول.</p></div>
+        <div class="card"><div class="card-icon"><i class="fas fa-gavel"></i></div><h3>استشارات قانونية</h3><p>نصائح سريعة وعملية للأفراد والعائلات والشركات.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- آراء العملاء -->
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="section-head" style="text-align:center;">
+        <p class="section-label">آراء العملاء</p>
+        <h2 class="section-title">ماذا يقول <span>العملاء</span></h2>
+      </div>
+      <div class="grid-2" style="gap:1.5rem;">
+        <div class="testimonial-card">
+          <p>أحمد ناصر ليس مجرد محامٍ، إنه حليف حقيقي. تعامل مع قضيتي بتعاطف ومعرفة قانونية حادة. دائمًا متاح وصادق.</p>
+          <h4>— سارة م.، التجمع الخامس</h4>
+        </div>
+        <div class="testimonial-card">
+          <p>كنت قلقًا بشأن نزاع عقاري، لكن أحمد أوضح لي كل شيء ووجهني إلى حل عادل. النزاهة في أسمى صورها — أوصي به بشدة.</p>
+          <h4>— كريم أ.، المعادي</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- شريحة دعوة للتواصل -->
+  <div class="cta-strip">
+    <div class="container">
+      <div class="cta-strip-inner">
+        <div>
+          <h2>هل أنت مستعد لمناقشة قضيتك؟</h2>
+          <p>اتصل مباشرة أو عبر واتساب للحصول على مساعدة فورية وسرية.</p>
+        </div>
+        <div class="cta-strip-btns">
+          <a href="tel:+201234567890" class="btn btn-dark"><i class="fas fa-phone-alt"></i> اتصل الآن</a>
+          <a href="https://wa.me/201234567890" target="_blank" class="btn btn-dark"><i class="fab fa-whatsapp"></i> واتساب</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ══════════════════════════ صفحة من نحن ══════════════════════════ -->
+<div id="about-page" class="page">
+  <section class="section">
+    <div class="container">
+      <div class="grid-2" style="margin-bottom:4rem;">
+        <div class="about-photo-wrap">
+          <img src="ahmed.png" alt="أحمد ناصر">
+          <div class="about-photo-badge">
+            <strong>2011</strong>
+            <span>عضو بالنقابة</span>
+          </div>
+        </div>
+        <div>
+          <div class="section-head">
+            <p class="section-label">القصة</p>
+            <h2 class="section-title">أحمد <span>ناصر</span></h2>
+          </div>
+          <p style="color:var(--text-muted); line-height:1.9; margin-bottom:1.2rem;">حصل أحمد ناصر على ليسانس الحقوق من جامعة القاهرة، ثم عمل في مكاتب محاماة رائدة قبل أن يؤسس مكتبه المستقل في التجمع الخامس. مهمته: دعم قانوني شخصي وموثوق يقوم على التواصل الإنساني الحقيقي.</p>
+          <p style="color:var(--text-muted); line-height:1.9; margin-bottom:2rem;">مثل الأفراد والعائلات ورجال الأعمال، واكتسب سمعة كونه محاميًا قويًا ومستشارًا متعاطفًا في آن واحد.</p>
+          <div>
+            <a href="tel:+201234567890" class="btn btn-gold"><i class="fas fa-phone-alt"></i> احجز استشارة</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-head">
+        <p class="section-label">المسيرة المهنية</p>
+        <h2 class="section-title">الخبرة <span>والخلفية</span></h2>
+      </div>
+      <div class="grid-2">
+        <div>
+          <div class="timeline-item"><h4>عضو بنقابة المحامين المصرية</h4><p>عضو نشط منذ 2011 بصلاحية المرافعة الكاملة أمام المحاكم المصرية.</p></div>
+          <div class="timeline-item"><h4>ممارسة مستقلة – التجمع الخامس</h4><p>تأسيس مكتب قانوني متخصص في الكمبوند الخامس لخدمة الأفراد والشركات.</p></div>
+          <div class="timeline-item"><h4>أكثر من 500 قضية ناجحة</h4><p>سجل حافل في القانون المدني والتجاري والأسرة والعقارات.</p></div>
+          <div class="timeline-item"><h4>أكثر من 800 عقد تمت صياغته ومراجعته</h4><p>خبرة واسعة في العقود التجارية والإيجارات واتفاقيات البيع.</p></div>
+        </div>
+        <div>
+          <div class="section-head"><p class="section-label">القيم الأساسية</p><h2 class="section-title" style="font-size:1.8rem;">ما <span>أؤمن به</span></h2></div>
+          <div class="card" style="margin-bottom:1rem;"><div style="display:flex;gap:1rem;align-items:flex-start;"><div class="card-icon"><i class="fas fa-star"></i></div><div><h3>النزاهة</h3><p>توجيه صادق، دون وعود كاذبة — أبدًا.</p></div></div></div>
+          <div class="card" style="margin-bottom:1rem;"><div style="display:flex;gap:1rem;align-items:flex-start;"><div class="card-icon"><i class="fas fa-heart"></i></div><div><h3>التفاني</h3><p>كل قضية مهمة. أستثمر وقتًا واهتمامًا حقيقيًا.</p></div></div></div>
+          <div class="card"><div style="display:flex;gap:1rem;align-items:flex-start;"><div class="card-icon"><i class="fas fa-user-friends"></i></div><div><h3>رعاية العميل</h3><p>تواصل واضح ومتاح طوال فترة القضية.</p></div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ══════════════════════════ صفحة الخدمات ══════════════════════════ -->
+<div id="services-page" class="page">
+  <section class="section">
+    <div class="container">
+      <div class="section-head" style="text-align:center; max-width:600px; margin: 0 auto 3rem;">
+        <p class="section-label">مجالات الممارسة</p>
+        <h2 class="section-title">الخدمات القانونية <span>التي أقدمها</span></h2>
+      </div>
+      <div class="grid-2" style="gap:1rem; margin-bottom:3rem;">
+        <div class="service-card"><div class="svc-icon"><i class="fas fa-landmark"></i></div><div><h3>التقاضي المدني</h3><p>الدعاوى، استرداد الديون، مخالفات العقود — تمثيل قوي في كل مرحلة.</p></div></div>
+        <div class="service-card"><div class="svc-icon"><i class="fas fa-users"></i></div><div><h3>قانون الأسرة</h3><p>الطلاق، الحضانة، والنفقة بسرية تامة ودقة قانونية.</p></div></div>
+        <div class="service-card"><div class="svc-icon"><i class="fas fa-file-contract"></i></div><div><h3>صياغة العقود</h3><p>اتفاقيات الشراكة، البيع، الإيجار، والعمل لحماية مصالحك.</p></div></div>
+        <div class="service-card"><div class="svc-icon"><i class="fas fa-building"></i></div><div><h3>قانون العقارات</h3><p>العناية الواجبة، تسجيل الملكية، فض المنازعات، وصفقات التطوير.</p></div></div>
+        <div class="service-card"><div class="svc-icon"><i class="fas fa-chart-line"></i></div><div><h3>القانون التجاري</h3><p>تأسيس الشركات، اتفاقيات المساهمين، والمنازعات التجارية.</p></div></div>
+        <div class="service-card"><div class="svc-icon"><i class="fas fa-gavel"></i></div><div><h3>استشارات قانونية</h3><p>نصائح سريعة وعملية للأفراد والشركات الصغيرة — واضحة وقابلة للتنفيذ.</p></div></div>
+      </div>
+      <div style="background:var(--black-card); border:1px solid var(--gold-border); border-radius:4px; padding:2.5rem; text-align:center;">
+        <p class="section-label" style="margin-bottom:0.5rem;">تواصل معي</p>
+        <h3 style="font-family:'Playfair Display',serif; font-size:1.5rem; color:var(--white); margin-bottom:0.8rem;">هل تحتاج استشارة قانونية مخصصة؟</h3>
+        <p style="color:var(--text-muted); margin-bottom:1.5rem;">تواصل عبر واتساب للحصول على رد سريع وسري.</p>
+        <a href="https://wa.me/201234567890" class="btn btn-whatsapp" target="_blank"><i class="fab fa-whatsapp"></i> راسلني على واتساب</a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ══════════════════════════ صفحة الاتصال ══════════════════════════ -->
+<div id="contact-page" class="page">
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-label">تواصل معي</p>
+        <h2 class="section-title">كن على <span>تواصل</span></h2>
+      </div>
+      <div class="grid-2">
+        <div>
+          <div class="contact-row"><div class="contact-row-icon"><i class="fas fa-phone-alt"></i></div><div><strong>اتصل بي</strong><a href="tel:+201234567890">+20 123 456 7890</a></div></div>
+          <div class="contact-row"><div class="contact-row-icon"><i class="fab fa-whatsapp"></i></div><div><strong>واتساب</strong><a href="https://wa.me/201234567890" target="_blank">+20 123 456 7890</a></div></div>
+          <div class="contact-row"><div class="contact-row-icon"><i class="fas fa-envelope"></i></div><div><strong>البريد الإلكتروني</strong><a href="mailto:ahmed@example.com">ahmed@example.com</a></div></div>
+          <div class="contact-row"><div class="contact-row-icon"><i class="fas fa-map-marker-alt"></i></div><div><strong>موقع المكتب</strong><span>فيلا 42، ساوث أكاديمي، التجمع الخامس، القاهرة الجديدة</span></div></div>
+          <div style="margin-top:2rem;">
+            <a href="https://wa.me/201234567890" class="btn btn-gold" target="_blank"><i class="fab fa-whatsapp"></i> أرسل رسالة</a>
+          </div>
+        </div>
+        <div>
+          <div class="card">
+            <h3 style="margin-bottom:0.5rem;">ساعات العمل</h3>
+            <p style="margin-bottom:1.5rem;">المواعيد يُفضل حجزها لضمان اهتمام مخصص.</p>
+            <div style="display:flex; flex-direction:column; gap:0.6rem;">
+              <div style="display:flex; justify-content:space-between; padding:0.7rem 0; border-bottom:1px solid rgba(255,255,255,0.05);"><span style="color:var(--text-muted); font-size:0.9rem;">الأحد – الخميس</span><span style="color:var(--gold); font-size:0.9rem; font-weight:600;">9:00 ص – 6:00 م</span></div>
+              <div style="display:flex; justify-content:space-between; padding:0.7rem 0; border-bottom:1px solid rgba(255,255,255,0.05);"><span style="color:var(--text-muted); font-size:0.9rem;">السبت</span><span style="color:var(--gold); font-size:0.9rem; font-weight:600;">10:00 ص – 3:00 م</span></div>
+              <div style="display:flex; justify-content:space-between; padding:0.7rem 0;"><span style="color:var(--text-muted); font-size:0.9rem;">الجمعة</span><span style="color:var(--text-muted); font-size:0.9rem;">مغلق</span></div>
+            </div>
+            <div class="map-placeholder">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>التجمع الخامس، القاهرة الجديدة</span>
+              <span style="font-size:0.8rem;">بالقرب من الجامعة الأمريكية</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+</main>
+
+<!-- تذييل الصفحة -->
+<footer>
+  <div class="container">
+    <p class="foot-logo">أحمد ناصر</p>
+    <p>© 2025 أحمد ناصر — محامٍ موثوق في التجمع الخامس</p>
+    <p style="margin-top:0.3rem;"><i class="fas fa-map-marker-alt" style="color:var(--gold);"></i> يخدم التجمع الخامس، مدينة نصر، المعادي، والقاهرة الكبرى</p>
+  </div>
+</footer>
+
+<!-- أزرار عائمة -->
+<div class="sticky-buttons">
+  <a href="tel:+201234567890" class="float-btn float-call"><i class="fas fa-phone-alt"></i> اتصل</a>
+  <a href="https://wa.me/201234567890" target="_blank" class="float-btn float-wa"><i class="fab fa-whatsapp"></i> واتساب</a>
+</div>
+
+<script>
+  const pages = {
+    home: document.getElementById('home-page'),
+    about: document.getElementById('about-page'),
+    services: document.getElementById('services-page'),
+    contact: document.getElementById('contact-page')
+  };
+  const navLinks = document.querySelectorAll('.nav-link');
+
+  function activatePage(pageId) {
+    Object.values(pages).forEach(p => p.classList.remove('active-page'));
+    if (pages[pageId]) pages[pageId].classList.add('active-page');
+    navLinks.forEach(link => {
+      link.classList.remove('active');
+      if (link.getAttribute('data-page') === pageId) link.classList.add('active');
+    });
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  navLinks.forEach(link => {
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      const page = link.getAttribute('data-page');
+      if (page && pages[page]) activatePage(page);
+    });
+  });
+
+  // عدادات متحركة للإحصائيات
+  function animateCounters() {
+    document.querySelectorAll('.stat-item h3').forEach(el => {
+      const target = parseInt(el.textContent);
+      if (isNaN(target)) return;
+      const suffix = el.textContent.replace(/[0-9]/g, '');
+      let current = 0;
+      const step = Math.ceil(target / 40);
+      const timer = setInterval(() => {
+        current = Math.min(current + step, target);
+        el.textContent = current + suffix;
+        if (current >= target) clearInterval(timer);
+      }, 35);
+    });
+  }
+
+  setTimeout(animateCounters, 400);
+</script>
+
+</body>
+</html>
